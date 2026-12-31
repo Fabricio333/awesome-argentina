@@ -89,9 +89,14 @@
     <path fill="url(#ventanas)" d="M1110 278h18v46h-18ZM1167 234h21v55h-21ZM1213 207h16v56h-16ZM1311 195h22v85h-22Z"/>
     <path fill="#0a416d" d="M1118 337v-25h22v-28h18v20h12v-36h7v-5h20v6h8v32h11v-18h28v-20h25v-12h37v32h16v-37h15v-6h12v6h12v61h11v-20h30v50Z"/>
     <path fill="#ffca67" d="M1144 291h8v6h-8zm35-17h7v7h-7zm37 14h19v4h-19zm76-31h8v9h-8zm35-2h15v5h-15z"/>
-    <path fill="#fff7df" stroke="#0a416d" stroke-width="3" d="M1250 328 1263 101 1275 66 1287 101 1299 328Z"/>
-    <path fill="#83c6d5" d="M1275 70 1286 101 1297 327H1275Z"/>
-    <path fill="#114171" d="M1263 100h24v2h-24zm5 9h4v10h-4zm11 0h4v10h-4zm-31 210h54v6h-54z"/>
+    <!-- Obelisco en metros: 67,5 de alto, 6,8 de base y 3,5 al inicio de la punta. -->
+    <g id="obelisco" transform="translate(1275 80) scale(3.6)" stroke-linejoin="round">
+      <path fill="#fff7df" d="M-3.4 67.5-1.75 4-.2 0H.2L1.75 4 3.4 67.5Z"/>
+      <path fill="#83c6d5" d="M.2 0 1.75 4 3.4 67.5H1.1L.57 4Z"/>
+      <path fill="#fff1c5" d="M-.2 0H.2L.57 4H-1.75Z"/>
+      <path fill="none" stroke="#0a416d" stroke-width=".55" d="M-3.4 67.5-1.75 4-.2 0H.2L1.75 4 3.4 67.5ZM-1.75 4H1.75"/>
+      <path fill="#092f51" d="M-1.01 4.85h.88v1.7h-.88ZM.92 4.85h.48v1.7H.92ZM-4 66h8v1.5h-8Z"/>
+    </g>
     <path fill="#072645" d="M1101 335v-9h55v-6h41v-9h39v14h96v-15h45v25Z"/>
     <!-- Río y Puente de la Mujer -->
     <path fill="url(#agua)" d="M763 333H1500V440H763Z"/>
