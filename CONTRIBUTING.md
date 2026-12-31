@@ -27,4 +27,4 @@ El [directorio web](https://fabricio333.github.io/awesome-argentina/) se arma a 
 
 Si un enlace falla o un dato cambió, [avisá acá](https://github.com/Fabricio333/awesome-argentina/issues/new) con el nombre del recurso y, si lo conocés, el nuevo enlace.
 
-[@Fabricio333](https://github.com/Fabricio333) mantiene esta lista y participó en Obelisk y Obelisk Sky, Typing Trainer, Liberture, Nostr WoT, Mapping Bitcoin, BitByBit y We Are Bitcoin. Podés proponer mejoras o pedir que revisemos cualquiera de esas entradas con los mismos criterios.
+[@Fabricio333](https://github.com/Fabricio333) mantiene esta lista y participó en Obelisk y Obelisk Sky, Typing Trainer, Liberture, Nostr WoT, Mapping Bitcoin y We Are Bitcoin. Podés proponer mejoras o pedir que revisemos cualquiera de esas entradas con los mismos criterios.

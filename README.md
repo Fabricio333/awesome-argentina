@@ -76,7 +76,6 @@
 - [La Crypta Dev](https://www.lacrypta.dev/) - Hackatones de Bitcoin, Lightning y Nostr en Argentina. Explorá los proyectos que se presentaron y sus repositorios.
 - [Nostr WoT](https://nostrwot.com/es) - Extensión para gestionar tu identidad en Nostr y aprobar permisos por sitio. El [SDK de TypeScript](https://nostrwot.com/es/docs/sdk) permite medir cuántos contactos separan a dos perfiles. [Código](https://github.com/nostr-wot/nostr-wot-extension).
 - [Mapping Bitcoin](https://mappingbitcoin.com/es/lugares-bitcoin-en-argentina) - Directorio de comercios que aceptan bitcoin en Argentina, con un mapa basado en OpenStreetMap.
-- [BitByBit](https://habits.bitbybit.com.ar/es) - Proyecto familiar que nació en una hackatón de La Crypta. Permite acordar tareas en casa y pagar la mesada en satoshis por Lightning. [Código](https://github.com/bitbybit-ar/bitbybit-habits).
 - [We Are Bitcoin](https://wearebitcoin.org/es/learn-about-bitcoin-economics) - Guías en español sobre dinero, inflación y poder adquisitivo con ejemplos cotidianos y fuentes para seguir leyendo.
 - [ONG Bitcoin Argentina](https://bitcoin.ar/) - Cursos y encuentros para aprender sobre Bitcoin, desde los primeros pasos hasta la formación profesional.
 
