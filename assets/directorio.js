@@ -23,6 +23,25 @@ function preferencia(clave, valor) {
 const favoritos = preferencia('guardados');
 const guardados = new Set(Array.isArray(favoritos) ? favoritos : []);
 
+const interruptor = $('#modo');
+const modoSistema = matchMedia('(prefers-color-scheme: dark)');
+function actualizarModo() {
+  const raiz = document.documentElement;
+  const oscuro = raiz.dataset.modo ? raiz.dataset.modo === 'oscuro' : modoSistema.matches;
+  interruptor.setAttribute('aria-checked', oscuro);
+  interruptor.title = oscuro ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro';
+  $('meta[name="theme-color"]').content = getComputedStyle(raiz).backgroundColor;
+}
+interruptor.addEventListener('click', () => {
+  const modo = interruptor.getAttribute('aria-checked') === 'true' ? 'claro' : 'oscuro';
+  document.documentElement.dataset.modo = modo;
+  preferencia('modo', modo);
+  actualizarModo();
+});
+modoSistema.addEventListener('change', actualizarModo);
+actualizarModo();
+interruptor.hidden = false;
+
 function vista(compacta) {
   $('#recursos').classList.toggle('compacta', compacta);
   $('#grilla').setAttribute('aria-pressed', !compacta);

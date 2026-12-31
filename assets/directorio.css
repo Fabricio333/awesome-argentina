@@ -6,14 +6,14 @@
 }
 :root {
   color-scheme: light dark;
-  --papel: #faf9f4;
-  --tinta: #092949;
-  --texto: #40566b;
-  --azul: #006a9c;
-  --borde: #d8dee2;
-  --fondo: #fff;
-  --suave: #eff3f5;
-  --activo: #d8f2ff;
+  --papel: light-dark(#faf9f4, #081a2c);
+  --tinta: light-dark(#092949, #f7f7ef);
+  --texto: light-dark(#40566b, #bccfdf);
+  --azul: light-dark(#006a9c, #74cfff);
+  --borde: light-dark(#d8dee2, #29445b);
+  --fondo: light-dark(#fff, #0e253c);
+  --suave: light-dark(#eff3f5, #142f48);
+  --activo: light-dark(#d8f2ff, #174568);
   --sol: #ffd05a;
   --barra: 4.6rem;
   --gap: clamp(1.25rem, 2.7vw, 2.25rem);
@@ -23,18 +23,8 @@
   scroll-padding-top: calc(var(--barra) + 1rem);
   scrollbar-gutter: stable;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --papel: #081a2c;
-    --tinta: #f7f7ef;
-    --texto: #bccfdf;
-    --azul: #74cfff;
-    --borde: #29445b;
-    --fondo: #0e253c;
-    --suave: #142f48;
-    --activo: #174568;
-  }
-}
+:root[data-modo="claro"] { color-scheme: light; }
+:root[data-modo="oscuro"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body, h1, h2, h3, p, ul { margin: 0; }
@@ -79,6 +69,35 @@ h3 { font-size: 1.24rem; }
 .cabecera nav, #buscador, #temas button, #controles, .vistas, #resumen, footer, .datos, .accesos,
 .navegacion, .identidad, #secciones, .barra-lectura, #etiquetas, #enlaces a { display: flex; align-items: center; }
 .cabecera nav { justify-content: flex-end; gap: 1.5rem; }
+#modo {
+  --lado: 2rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, var(--lado));
+  grid-template-rows: var(--lado);
+  place-items: center;
+  padding: .18rem;
+  color: var(--texto);
+  background: var(--fondo);
+  box-shadow: inset 0 0 0 1px var(--borde);
+  border-radius: 2rem;
+}
+#modo::before {
+  content: '';
+  position: absolute;
+  inset: .18rem auto auto .18rem;
+  width: var(--lado);
+  height: var(--lado);
+  border-radius: 50%;
+  background: var(--sol);
+}
+#modo[aria-checked=true]::before { transform: translateX(100%); background: #8cd9ff; }
+#modo .ico { position: relative; width: 1.18rem; height: 1.18rem; }
+#modo[aria-checked=false] .ico:first-child, #modo[aria-checked=true] .ico:last-child { color: #092949; }
+#modo:hover { box-shadow: inset 0 0 0 1px var(--azul); }
+@media (prefers-reduced-motion: no-preference) {
+  #modo::before { transition: transform .18s ease, background-color .18s ease; }
+}
 .github { font-size: .93rem; font-weight: 700; }
 .github .ico { width: 1.38rem; height: 1.38rem; }
 .github:hover, .marca:hover { color: var(--azul); }
@@ -235,12 +254,16 @@ dialog::backdrop { background: #01172ec2; }
 #markdown tr:nth-child(2n), #markdown th { background: var(--suave); }
 
 @media (max-width: 72rem) {
+  .cabecera nav { gap: 1rem; }
   #recursos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .proponer span { display: none; }
   .compacta .tarjeta { display: block; }
   .compacta .datos { margin-right: 2.5rem; }
   .compacta .guardar { top: .6rem; }
   .compacta .accesos { margin: .4rem 0 -.65rem 3.9rem; justify-content: flex-start; }
+}
+@media (max-width: 63rem) {
+  #buscador kbd { display: none; }
 }
 @media (max-width: 60rem) {
   .columnas { grid-template-columns: auto 1fr; gap: 1.25rem; }
@@ -252,7 +275,7 @@ dialog::backdrop { background: #01172ec2; }
   #buscador { padding-left: .7rem; }
   #recursos { gap: 1rem; }
 }
-@media (max-width: 49rem) {
+@media (max-width: 56rem) {
   :root { --barra: 4rem; }
   .cabecera { top: -2.94rem; }
   .ancho { width: calc(100% - 2rem); }
@@ -262,9 +285,10 @@ dialog::backdrop { background: #01172ec2; }
   .marca img { width: 1.95rem; height: 1.95rem; }
   #buscador { order: 1; flex: 1 0 100%; max-width: none; }
   #buscar { font-size: 1rem; }
-  kbd { display: none; }
   .proponer { padding: 0 .72rem; min-height: 2.3rem; font-size: .84rem; }
   #mis-guardados, .github { height: 2.25rem; width: 1.7rem; }
+}
+@media (max-width: 49rem) {
   .contenido { margin-top: 1rem; }
   #directorio > h1 img { aspect-ratio: auto; border-radius: .65rem; }
   #directorio > h1:not([hidden]) { margin-bottom: 1rem; }
@@ -308,13 +332,14 @@ dialog::backdrop { background: #01172ec2; }
   #markdown h1 { font-size: 1.4rem; }
   #markdown h2 { font-size: 1.22rem; }
 }
-@media (max-width: 27rem) {
-  .cabecera .columnas { column-gap: .45rem; }
+@media (max-width: 32rem) {
+  .cabecera .columnas { column-gap: .35rem; }
+  #modo { --lado: 1.72rem; }
+  .marca { flex: 1 1 7rem; max-width: max-content; font-size: .95rem; white-space: normal; line-height: 1.1; }
   .proponer { font-size: 0; width: 2.25rem; padding: 0; }
   .proponer .ico { margin: 0; }
 }
 @media (max-width: 24rem) {
-  .marca { font-size: .98rem; }
   .ancho { width: calc(100% - 1.4rem); }
   #repositorios { width: 7.5rem; }
   #selector { padding-inline: .3rem; }
