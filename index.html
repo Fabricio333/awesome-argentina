@@ -1,0 +1,67 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awesome Argentina · Proyectos, datos y comunidades</title>
+  <meta name="description" content="Explorá software hecho en Argentina, APIs, mapas, datos abiertos y comunidades tecnológicas de todo el país. Una selección abierta a tus aportes.">
+  <meta name="theme-color" content="#06294e">
+  <meta property="og:title" content="Awesome Argentina">
+  <meta property="og:description" content="Software hecho acá, datos sobre Argentina y comunidades de todo el país.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:url" content="https://fabricio333.github.io/awesome-argentina/">
+  <meta property="og:image" content="https://fabricio333.github.io/awesome-argentina/assets/compartir.png">
+  <meta property="og:image:alt" content="Awesome Argentina, con el sol sobre los Andes, el Obelisco y un mate.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/sol.svg">
+  <link rel="stylesheet" href="assets/directorio.css">
+  <script src="assets/directorio.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#directorio">Ir al directorio</a>
+  <header>
+    <nav aria-label="Enlaces del proyecto">
+      <span class="marca"><img src="assets/sol.svg" width="32" height="32" alt="">Guía de tecnología argentina</span>
+      <a href="https://github.com/Fabricio333/awesome-argentina">GitHub ↗</a>
+      <a class="proponer" href="https://github.com/Fabricio333/awesome-argentina/issues/new?template=propuesta.yml">+ Proponer un recurso</a>
+    </nav>
+    <h1><img src="assets/portada.svg" width="1500" height="440" alt="Awesome Argentina"></h1>
+  </header>
+  <main id="directorio">
+    <div id="controles" hidden>
+      <label class="buscador">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="buscar" type="search" aria-label="Buscar en el directorio" placeholder="Buscá en el directorio…" autocomplete="off" aria-keyshortcuts="/">
+        <kbd>/</kbd>
+      </label>
+      <select id="selector" aria-label="Filtrar por tema"></select>
+      <button id="azar" type="button" title="Mostrar un recurso al azar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" transform="rotate(-8 12 12)" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="8" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="17" cy="16" r="1.8"/></svg>
+        Sorprendeme
+      </button>
+    </div>
+    <div class="columnas">
+      <nav id="temas" aria-label="Filtrar por tema" hidden></nav>
+      <div>
+        <div id="resumen" hidden>
+          <span id="estado" role="status"></span>
+          <button id="limpiar" type="button">Ver todo</button>
+        </div>
+        <div id="lista">
+          {% capture readme %}{% include_relative README.md %}{% endcapture %}
+          {% assign lista = readme | split: '<!-- directorio -->' | last | split: '<!-- fin del directorio -->' | first %}
+          {{ lista | markdownify }}
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>¿Falta un proyecto de tu ciudad? <a href="https://github.com/Fabricio333/awesome-argentina/blob/main/CONTRIBUTING.md">Sumalo a la lista</a>.</p>
+    <a href="#directorio">Volver al inicio ↑</a>
+  </footer>
+</body>
+</html>

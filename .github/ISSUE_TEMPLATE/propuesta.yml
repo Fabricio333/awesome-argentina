@@ -1,0 +1,27 @@
+name: Proponer un recurso
+description: Sumá un proyecto, una fuente de datos o una comunidad de Argentina.
+title: "Sumar: "
+body:
+  - type: input
+    id: enlace
+    attributes:
+      label: Enlace principal
+      description: Usá el sitio oficial, la documentación o el repositorio original.
+      placeholder: https://datosgobar.github.io/georef-ar-api/
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: ¿Para qué sirve?
+      description: Contanos un ejemplo concreto. Aclará si hay requisitos de acceso.
+      placeholder: Con la latitud y la longitud de un punto en Rosario, pude consultar el municipio y la provincia.
+    validations:
+      required: true
+  - type: textarea
+    id: origen
+    attributes:
+      label: ¿Qué relación tiene con Argentina?
+      description: Indicá la ciudad, la provincia, el equipo o el problema local. Si formás parte del proyecto, contanos qué hacés.
+    validations:
+      required: true
