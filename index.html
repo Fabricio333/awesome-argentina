@@ -18,50 +18,109 @@ layout: null
   <meta property="og:image:alt" content="Awesome Argentina, con el sol sobre los Andes, el Obelisco y un mate.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/sol.svg">
-  <link rel="stylesheet" href="assets/directorio.css">
-  <script src="assets/directorio.js" defer></script>
+  <link rel="preload" href="assets/vendor/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/directorio.css?v=2">
+  <script type="module" src="assets/directorio.js?v=2"></script>
 </head>
 <body>
   <a class="salto" href="#directorio">Ir al directorio</a>
-  <header>
-    <nav aria-label="Enlaces del proyecto">
-      <span class="marca"><img src="assets/sol.svg" width="32" height="32" alt="">Guía de tecnología argentina</span>
-      <a href="https://github.com/Fabricio333/awesome-argentina">GitHub ↗</a>
-      <a class="proponer" href="https://github.com/Fabricio333/awesome-argentina/issues/new?template=propuesta.yml">+ Proponer un recurso</a>
-    </nav>
-    <h1><img src="assets/portada.svg" width="1500" height="440" alt="Awesome Argentina"></h1>
-  </header>
-  <main id="directorio">
-    <div id="controles" hidden>
-      <label class="buscador">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-        <input id="buscar" type="search" aria-label="Buscar en el directorio" placeholder="Buscá en el directorio…" autocomplete="off" aria-keyshortcuts="/">
-        <kbd>/</kbd>
-      </label>
-      <select id="selector" aria-label="Filtrar por tema"></select>
-      <button id="azar" type="button" title="Mostrar un recurso al azar">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" transform="rotate(-8 12 12)" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7" cy="8" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="17" cy="16" r="1.8"/></svg>
-        Sorprendeme
-      </button>
-    </div>
-    <div class="columnas">
-      <nav id="temas" aria-label="Filtrar por tema" hidden></nav>
-      <div>
-        <div id="resumen" hidden>
-          <span id="estado" role="status"></span>
-          <button id="limpiar" type="button">Ver todo</button>
+  <header class="cabecera">
+    <div class="ancho columnas">
+      <a class="marca" href="./"><img src="assets/sol.svg" width="36" height="36" alt="">Awesome Argentina</a>
+      <nav aria-label="Enlaces del directorio">
+        <div id="buscador" role="search" hidden>
+          <svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#buscar"/></svg>
+          <input id="buscar" type="search" aria-label="Buscar en el directorio" placeholder="Buscá proyectos, APIs y más…" autocomplete="off" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
         </div>
-        <div id="lista">
-          {% capture readme %}{% include_relative README.md %}{% endcapture %}
-          {% assign lista = readme | split: '<!-- directorio -->' | last | split: '<!-- fin del directorio -->' | first %}
-          {{ lista | markdownify }}
+        <button id="mis-guardados" class="icono" aria-label="Ver guardados" hidden><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#guardados"/></svg></button>
+        <a class="github" href="https://github.com/Fabricio333/awesome-argentina" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#github"/></svg><span>GitHub</span></a>
+        <a class="boton primario proponer" aria-label="Proponer un recurso" href="https://github.com/Fabricio333/awesome-argentina/issues/new?template=propuesta.yml"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#sumar"/></svg>Proponer<span> un recurso</span></a>
+      </nav>
+    </div>
+  </header>
+  <div class="ancho columnas contenido">
+    <nav id="temas" aria-label="Filtrar recursos" hidden></nav>
+    <main id="directorio" tabindex="-1">
+      <h1><img src="assets/portada.svg" width="1500" height="440" alt="Awesome Argentina"></h1>
+      <div id="controles" hidden>
+        <h2><span id="titulo-lista"></span><span class="cuenta" id="cantidad"></span></h2>
+        <select id="selector" aria-label="Filtrar recursos"></select>
+        <button id="azar" class="boton" title="Abrir un recurso al azar" aria-label="Sorprendeme">
+          <svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#azar"/></svg><span>Sorprendeme</span>
+        </button>
+        <div class="vistas" role="group" aria-label="Vista del directorio">
+          <button class="icono" id="grilla" aria-label="Vista de tarjetas" title="Tarjetas"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#grilla"/></svg></button>
+          <button class="icono" id="compacta" aria-label="Vista de lista" title="Lista"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#lista"/></svg></button>
         </div>
       </div>
+      <div id="resumen" hidden><span id="estado" role="status"></span><button id="limpiar">Ver todo</button></div>
+      <div id="lista">
+        {% capture readme %}{% include_relative README.md %}{% endcapture %}
+        {% assign lista = readme | split: '<!-- directorio -->' | last | split: '<!-- fin del directorio -->' | first %}
+        {{ lista | markdownify }}
+      </div>
+      <ul id="recursos" aria-label="Recursos" hidden></ul>
+      <footer>
+        <a href="https://github.com/Fabricio333/awesome-argentina/blob/main/CONTRIBUTING.md">Cómo colaborar</a>
+        <a href="https://github.com/Fabricio333/awesome-argentina/blob/main/assets/proyectos/fuentes.md">Fuentes de las imágenes</a>
+        <a href="#directorio">Volver arriba ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <template id="tarjeta" data-fichas="{{ site.data.fichas | jsonify | escape }}">
+    <li class="tarjeta">
+      <img class="banner" width="960" height="410" alt="" loading="lazy">
+      <div class="datos">
+        <img class="logo" width="50" height="50" alt="" loading="lazy">
+        <button class="icono guardar"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#guardados"/></svg></button>
+        <h3><a class="abrir"></a></h3>
+        <p></p>
+      </div>
+      <div class="accesos">
+        <a class="leer"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#readme"/></svg><span></span></a>
+        <a class="destino" target="_blank" rel="noopener noreferrer"><span></span><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#salir"/></svg></a>
+      </div>
+    </li>
+  </template>
+
+  <dialog id="ficha" aria-labelledby="nombre">
+    <nav class="navegacion" aria-label="Recorrer resultados">
+      <button id="anterior" class="icono" aria-label="Anterior" title="Anterior (←)"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#anterior"/></svg></button>
+      <span id="posicion"></span>
+      <button id="siguiente" class="icono" aria-label="Siguiente" title="Siguiente (→)"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#siguiente"/></svg></button>
+      <button id="copiar" class="icono" aria-label="Copiar enlace" title="Copiar enlace"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#enlace"/></svg></button>
+      <button class="icono guardar"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#guardados"/></svg></button>
+      <button id="cerrar" class="icono" aria-label="Cerrar ficha" title="Cerrar (Esc)" autofocus><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#cerrar"/></svg></button>
+    </nav>
+    <div class="identidad">
+      <img class="logo" width="54" height="54" alt="">
+      <div><small id="categoria"></small><h2 id="nombre" aria-live="polite"></h2></div>
+      <a class="boton primario" id="visitar" target="_blank" rel="noopener noreferrer">Ir al sitio <svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#salir"/></svg></a>
+      <a class="boton" id="repo" target="_blank" rel="noopener noreferrer" aria-label="Ver código en GitHub"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#github"/></svg><span>GitHub</span></a>
     </div>
-  </main>
-  <footer>
-    <p>¿Falta un proyecto de tu ciudad? <a href="https://github.com/Fabricio333/awesome-argentina/blob/main/CONTRIBUTING.md">Sumalo a la lista</a>.</p>
-    <a href="#directorio">Volver al inicio ↑</a>
-  </footer>
+    <div id="secciones" role="group" aria-label="Secciones de la ficha">
+      <button id="ver-guia" aria-controls="guia">Guía rápida</button>
+      <button id="ver-readme" aria-controls="lectura"><svg class="ico" aria-hidden="true"><use href="assets/iconos.svg#readme"/></svg>README</button>
+    </div>
+    <div id="guia" class="panel" tabindex="0">
+      <div class="presentacion"><img class="banner" width="960" height="410" alt=""><div><p id="descripcion"></p><div id="etiquetas"></div></div></div>
+      <h3>Por dónde empezar</h3>
+      <p id="inicio"></p>
+      <div id="enlaces"></div>
+    </div>
+    <div id="lectura" class="panel" tabindex="0" hidden>
+      <div class="barra-lectura">
+        <select id="repositorios" aria-label="Elegir repositorio" hidden></select>
+        <select id="indice" aria-label="Ir a una sección del README" hidden></select>
+        <a id="original" target="_blank" rel="noopener noreferrer">Ver original ↗</a>
+      </div>
+      <div id="aviso" role="status"></div>
+      <button class="boton" id="reintentar" hidden>Volver a intentar</button>
+      <article id="markdown"></article>
+    </div>
+    <div id="confirmacion" role="status" hidden></div>
+  </dialog>
 </body>
 </html>

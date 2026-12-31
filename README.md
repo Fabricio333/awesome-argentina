@@ -5,6 +5,7 @@
 <p align="center"><strong>Software hecho acá, datos sobre Argentina y comunidades de todo el país.</strong></p>
 <p align="center">
   <a href="https://fabricio333.github.io/awesome-argentina/"><strong>Buscar en el directorio</strong></a> ·
+  <a href="https://fabricio333.github.io/awesome-argentina/?tema=con-readme">Leer los README</a> ·
   <a href="https://github.com/Fabricio333/awesome-argentina/issues/new?template=propuesta.yml">Proponer un recurso</a> ·
   <a href="CONTRIBUTING.md">Cómo colaborar</a>
 </p>

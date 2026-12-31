@@ -21,7 +21,15 @@ Dejamos afuera los enlaces de referido, las páginas que solo ofrecen contratar 
 
 3. Probá los enlaces en una ventana privada. En la descripción del cambio, incluí un ejemplo concreto y la fuente que permite comprobar el vínculo con Argentina.
 
-El [directorio web](https://fabricio333.github.io/awesome-argentina/) se arma a partir de las secciones entre los comentarios `directorio` y `fin del directorio` del README. Si agregás una sección, usá un título de nivel dos (`##`) y sumala al índice. No hace falta editar el sitio.
+El [directorio web](https://fabricio333.github.io/awesome-argentina/) se arma a partir de las secciones entre los comentarios `directorio` y `fin del directorio` del README. Si agregás una sección, usá un título de nivel dos (`##`) y sumala al índice. Con eso ya aparece en el sitio.
+
+### Si querés completar la ficha web
+
+- Usá una entrada de [_data/fichas.yml](_data/fichas.yml) como modelo. La clave sale del nombre en minúsculas, sin tildes y con guiones entre palabras. Por ejemplo, `Godot Engine` se convierte en `godot-engine`.
+- Sumá un resumen corto, dos o tres etiquetas, un primer paso concreto y enlaces que lleven a la acción. Si hay código público, indicá `repo: dueño/proyecto`. Comprobá que tenga un `README.md` en la raíz de la rama principal. En `tambien` podés asociar otros repositorios del proyecto.
+- Guardá el logo (`godot-engine-logo.webp`, 144 × 144) y la portada (`godot-engine.webp`, 960 × 410) en [assets/proyectos](assets/proyectos/). Usá material que se pueda compartir y agregá las [fuentes originales](assets/proyectos/fuentes.md).
+
+El lector pide el Markdown a GitHub cuando lo abrís y conserva el texto durante la visita. La guía y los enlaces del directorio siguen disponibles si falla esa descarga.
 
 ## Correcciones y transparencia
 

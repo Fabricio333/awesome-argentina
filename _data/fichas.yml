@@ -1,0 +1,296 @@
+obelisk:
+  repo: obelisk-app/obelisk
+  tambien:
+    Obelisk Sky: obelisk-app/obelisk-sky
+  etiquetas: [Nostr, Chat, TypeScript]
+  resumen: Chat y salas de voz en Nostr, con una isla 3D donde cada canal es una casa.
+  inicio: Abrí la plaza en Obelisk Sky para recorrer los canales o usá la versión de chat para crear una comunidad. Las dos comparten tu identidad de Nostr.
+  enlaces:
+    Explorar Obelisk Sky: https://sky.obelisk.ar/
+    Guía en español: https://obelisk.ar/es/guides/what-is-obelisk
+    Código de la isla 3D: https://github.com/obelisk-app/obelisk-sky
+godot-engine:
+  repo: godotengine/godot
+  etiquetas: [Videojuegos, GDScript, C++]
+  resumen: Motor libre para desarrollar juegos 2D y 3D para computadoras, celulares y la web.
+  inicio: En la guía en español, empezá por «Tu primer juego 2D». Vas a crear una escena, mover al personaje y llevar el puntaje.
+  enlaces:
+    Manual en español: https://docs.godotengine.org/es/stable/
+    Historia del motor: https://godotengine.org/article/retrospective-and-future/
+azukar:
+  repo: maxisimonazzi/Azukar-FPGA
+  etiquetas: [Hardware, FPGA, KiCad]
+  resumen: Placa de la UTN de Tucumán para experimentar con circuitos digitales y FPGA.
+  inicio: Abrí la carpeta del proyecto en KiCad para revisar el circuito y la distribución de los componentes antes de fabricar la placa.
+  enlaces:
+    Archivos de KiCad: https://github.com/maxisimonazzi/Azukar-FPGA/tree/main/project
+    Modelo de la placa: https://github.com/maxisimonazzi/Azukar-FPGA/blob/main/images/azukar-hero.png
+typing-trainer:
+  repo: Fabricio333/typing-trainer
+  etiquetas: [Mecanografía, Educación, JavaScript]
+  resumen: Aprendé a escribir sin mirar el teclado con lecciones en español y práctica personalizada.
+  inicio: Hacé una prueba breve. Al terminar, probá el modo de práctica que insiste con tus teclas más difíciles. El progreso queda en tu navegador.
+  enlaces:
+    Empezar a practicar: https://typing.fabriok.ar/type/
+pilas-bloques:
+  repo: Program-AR/pilas-bloques-app
+  etiquetas: [Educación, Programación, Escuelas]
+  resumen: Desafíos con bloques para aprender a programar en la escuela, también sin conexión.
+  inicio: Abrí un desafío, arrastrá los bloques y ejecutá el programa. Si vas a trabajar en un aula sin internet, descargá antes la versión de escritorio.
+  enlaces:
+    Jugar en el navegador: https://pilasbloques.program.ar/online/
+    Descargas: https://github.com/Program-AR/pilas-bloques-app/releases
+liberture:
+  repo: Liberture/liberture
+  etiquetas: [Hábitos, Productividad, TypeScript]
+  resumen: Una grilla semanal de hábitos que podés completar a mano o por voz.
+  inicio: Probá con una meta chica, como caminar después de almorzar tres veces por semana. Registrá cada salida y compará tus semanas en la vista de matriz.
+  enlaces:
+    Abrir el registro: https://liberture.com/tracker/habits
+    Documentación de la API: https://liberture.com/docs
+esjs:
+  repo: es-js/esjs
+  etiquetas: [Lenguajes, JavaScript, Educación]
+  resumen: Escribí JavaScript en español y probá el resultado desde el navegador.
+  inicio: Abrí el tutorial interactivo y modificá uno de los ejemplos. Después compará la sintaxis de EsJS con el JavaScript que genera.
+  enlaces:
+    Tutorial interactivo: https://aprender.esjs.dev/
+chelang:
+  repo: francodilu/CheLang
+  etiquetas: [Lenguajes, Python, Humor]
+  resumen: Un lenguaje bien argentino. En vez de if, escribís «ponele que».
+  inicio: Probá con «che goles son 3». El manual explica cómo combinar variables, condicionales y funciones en archivos .che.
+  enlaces:
+    Versiones para descargar: https://github.com/francodilu/CheLang/releases
+datos-argentina:
+  repo: datosgobar/datos.gob.ar
+  etiquetas: [Datos abiertos, Gobierno, API]
+  resumen: Conjuntos de datos públicos para descargar por tema, organismo o formato.
+  inicio: Filtrá por el organismo que produce el dato. Revisá la fecha de actualización y la licencia de cada conjunto antes de integrarlo. El repositorio corresponde al portal.
+  enlaces:
+    Catálogo de APIs: https://datos.gob.ar/apis/
+    Guías y herramientas: https://datosgobar.github.io/
+argentinadatos:
+  repo: enzonotario/argentinadatos.com
+  etiquetas: [API, EsJS, JSON]
+  resumen: API no oficial de feriados, inflación, tasas y votaciones del Congreso.
+  inicio: Abrí los feriados del año en JSON. Cada registro incluye una fecha, el nombre y el tipo de día. Podés usar esos campos para armar un calendario laboral.
+  enlaces:
+    Feriados en JSON: https://api.argentinadatos.com/v1/feriados
+    Inflación mensual en JSON: https://api.argentinadatos.com/v1/finanzas/indices/inflacion
+series-de-tiempo:
+  repo: datosgobar/series-tiempo-ar-api
+  etiquetas: [Estadísticas, Inflación, API]
+  resumen: Indicadores oficiales como el índice de precios al consumidor, en CSV y JSON.
+  inicio: Descargá los doce últimos valores del IPC y graficá el nivel del índice por mes. Para medir la variación mensual, compará cada valor con el del mes anterior.
+  enlaces:
+    Últimos 12 valores del IPC en CSV: https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26&limit=12&sort=desc&format=csv
+    Explorar series: https://datos.gob.ar/series/
+    Integrar con planillas: https://datosgobar.github.io/series-tiempo-ar-api/spreadsheet-integration/
+argendata:
+  repo: argendatafundar/data
+  etiquetas: [Visualización, Estadísticas, Datos abiertos]
+  resumen: Gráficos de Fundar con datos descargables sobre cómo cambia la Argentina.
+  inicio: Elegí un gráfico, leé la definición del indicador y buscá la tabla que lo alimenta en la biblioteca. El repositorio reúne los conjuntos de datos por tema.
+  enlaces:
+    Biblioteca de datos: https://argendatafundar.github.io/biblioteca/
+eph:
+  repo: ropensci/eph
+  etiquetas: [R, INDEC, Hogares]
+  resumen: Herramientas de R para analizar la Encuesta Permanente de Hogares del INDEC.
+  inicio: Usá get_microdata() para elegir un trimestre y una base de hogares o personas. Si querés seguir los mismos casos a lo largo del tiempo, consultá organize_panels().
+  enlaces:
+    Primeros pasos en R: https://ropensci.github.io/eph/articles/eph.html
+georef:
+  repo: datosgobar/georef-ar-api
+  etiquetas: [API, Geocodificación, Python]
+  resumen: Normalizá direcciones y convertí coordenadas en localidades, municipios y provincias.
+  inicio: Buscá Santa Rosa y compará los códigos de las localidades. Cuando cruces dos tablas de Georef, guardá el identificador como texto para conservar los ceros iniciales.
+  enlaces:
+    Buscar Santa Rosa en JSON: https://apis.datos.gob.ar/georef/api/localidades?nombre=Santa%20Rosa&exacto=true&campos=id,nombre,provincia.nombre,departamento.nombre&max=50
+    Ubicar una coordenada: https://apis.datos.gob.ar/georef/api/ubicacion?lat=-32.9478&lon=-60.6303
+    Procesar un CSV: https://datosgobar.github.io/georef-ux/
+capas-del-instituto-geografico-nacional:
+  etiquetas: [IGN, Cartografía, GeoJSON]
+  resumen: Cartografía oficial de rutas, ferrocarriles y otras capas en GeoJSON, Shapefile o CSV.
+  inicio: En el catálogo del IGN, buscá «Red vial nacional». Elegí GeoJSON para abrir la capa en un mapa web o conectá QGIS al servicio WFS para consultar entidades.
+  enlaces:
+    Geoservicios WMS y WFS: https://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/ServiciosOGC
+idecor:
+  etiquetas: [Córdoba, Catastro, QGIS]
+  resumen: Mapas de parcelas, relieve y uso del suelo de la provincia de Córdoba.
+  inicio: Buscá una zona en Mapas Córdoba y activá las capas que necesitás. Si querés trabajar en QGIS, copiá la dirección del servicio que figura en la ficha de la capa.
+  enlaces:
+    Abrir Mapas Córdoba: https://www.mapascordoba.gob.ar/
+    Mapas para descargar: https://www.idecor.gob.ar/mapas-para-descargar/
+geoar:
+  repo: PoliticaArgentina/geoAr
+  etiquetas: [R, Cartografía, Censos]
+  resumen: Geometrías y códigos de provincias y departamentos para trabajar con mapas en R.
+  inicio: Consultá show_arg_codes() y elegí una provincia. Con get_geo() podés traer sus geometrías y cruzarlas con una tabla de indicadores.
+  enlaces:
+    Referencia de funciones: https://politicaargentina.github.io/geoAr/reference/index.html
+mapbiomas-argentina:
+  etiquetas: [Imágenes satelitales, Suelos, GeoTIFF]
+  resumen: Mapas anuales de la cobertura y el uso del suelo desde 1985.
+  inicio: Compará dos años de una misma colección para ver dónde avanzó el área urbana o retrocedió la vegetación. Usá la leyenda de esa colección para interpretar los colores.
+  enlaces:
+    Descargar GeoTIFF: https://argentina.mapbiomas.org/descargas/mapas-para-descargar-geotiff/
+    Consultar colecciones: https://argentina.mapbiomas.org/descargas/mapas-de-la-coleccion/
+instituto-nacional-del-agua:
+  etiquetas: [INA, Hidrología, API]
+  resumen: Altura de ríos, caudales y lluvias por estación en la Cuenca del Plata.
+  inicio: Desde el asistente del INA elegí una estación, una variable y un intervalo. Verificá si la serie corresponde a observaciones o simulaciones antes de descargarla.
+  enlaces:
+    Armar una consulta: https://alerta.ina.gob.ar/pub/gui/apibase
+    Visualizador hidrológico: https://www.argentina.gob.ar/ina/recursos/catalogo-informacion-hidrologica
+clementina-patagonica:
+  etiquetas: [Drones, Patagonia, Datos abiertos]
+  resumen: Relevamientos con drones para estudiar los cambios en los paisajes de la Patagonia.
+  inicio: Explorá el mapa, seleccioná un vuelo y revisá la fecha, el equipo responsable y las condiciones de acceso. Las guías explican cómo aportar tus propias imágenes.
+  enlaces:
+    Explorar relevamientos: https://clementinapatagonica.org/mapa
+    Guías del proyecto: https://clementinapatagonica.org/guias
+sistema-de-informacion-de-biodiversidad:
+  etiquetas: [SIB, Parques nacionales, Especies]
+  resumen: Especies registradas en parques nacionales, con fichas y mapas de áreas protegidas.
+  inicio: Elegí un parque nacional y consultá las especies citadas. Para publicar un mapa, buscá también las referencias y las instrucciones de atribución del SIB.
+  enlaces:
+    Atlas de mapas: https://sib.gob.ar/cartografia
+    Cómo citar los datos: https://sib.gob.ar/institucional/como-citar-sib
+apis-del-banco-central:
+  etiquetas: [BCRA, Finanzas, API]
+  resumen: Series oficiales de reservas, tasas de interés y cotizaciones del BCRA.
+  inicio: Elegí una variable en el catálogo de estadísticas monetarias y revisá su unidad y frecuencia. El manual de cada versión detalla los parámetros y el formato de respuesta.
+  enlaces:
+    Estadísticas monetarias: https://www.bcra.gob.ar/documentacion-apis/?fileName=estadisticas-monetarias-v4
+    Estadísticas cambiarias: https://www.bcra.gob.ar/documentacion-apis/?fileName=estadisticascambiarias-v1
+dolarapi:
+  repo: enzonotario/dolarapi.com
+  etiquetas: [Cotizaciones, EsJS, API]
+  resumen: Dólar oficial, blue, MEP y contado con liquidación en una sola consulta.
+  inicio: Compará los campos compra, venta y fechaActualizacion de cada registro. La API reúne cotizaciones de fuentes públicas y es independiente del Banco Central.
+  enlaces:
+    Cotizaciones en JSON: https://dolarapi.com/v1/dolares
+factura-electronica-de-arca:
+  etiquetas: [AFIP, Comprobantes, Servicios web]
+  resumen: Manuales de ARCA, antes AFIP, para integrar servicios de facturación electrónica.
+  inicio: Para comprobantes locales revisá wsfev1. Para exportaciones buscá wsfexv1. Probá la integración con certificados de homologación antes de pasar a producción.
+  enlaces:
+    Manuales de homologación: https://www.arca.gob.ar/ws/documentacion/homologacion-externa.asp
+    Catálogo de servicios: https://www.arca.gob.ar/ws/documentacion/catalogo.asp
+arca-sdk:
+  repo: ralcorta/arcasdk
+  etiquetas: [AFIP, TypeScript, Node.js]
+  resumen: Biblioteca de TypeScript para emitir comprobantes y consultar padrones de ARCA.
+  inicio: Empezá por la documentación de @arcasdk/core con un certificado de homologación. Guardá el certificado y la clave privada fuera del repositorio.
+  enlaces:
+    Documentación del SDK: https://www.afipts.com/
+arcli:
+  repo: LcsGrz/arcli
+  etiquetas: [AFIP, CLI, TypeScript]
+  resumen: Asistente de terminal para emitir y consultar facturas con tu certificado de ARCA.
+  inicio: Revisá la guía de configuración y empezá por el modo interactivo. Podés consultar comprobantes antes de automatizar cualquier emisión.
+  enlaces:
+    Guía de ARCLI: https://arcli.com.ar/
+presupuesto-abierto:
+  etiquetas: [Gasto público, Transparencia, API]
+  resumen: Seguí cuánto del presupuesto nacional se asignó y cuánto se ejecutó.
+  inicio: Elegí un ejercicio y una jurisdicción. Compará el crédito vigente con el gasto devengado. Podés bajar tablas directamente o solicitar un token gratuito para la API.
+  enlaces:
+    Descargar tablas: https://www.presupuestoabierto.gob.ar/sici/datos-abiertos
+    Visualizaciones: https://www.presupuestoabierto.gob.ar/sici/visualizaciones
+    Acceso a la API: https://www.presupuestoabierto.gob.ar/api/
+resultados-electorales:
+  etiquetas: [Elecciones, DINE, Datos abiertos]
+  resumen: Datos históricos del escrutinio provisorio de la Dirección Nacional Electoral.
+  inicio: Seleccioná el año, el distrito y la categoría. Para comparar elecciones, comprobá el porcentaje de mesas computadas y las agrupaciones de cada año.
+  enlaces:
+    Explorar resultados: https://resultados.mininterior.gob.ar/
+    Archivos de las elecciones 2023: https://www.argentina.gob.ar/dine/resultados-electorales/elecciones-2023
+civictech-ar:
+  etiquetas: [Participación, Datos abiertos, JSON]
+  resumen: Mapa de tecnología cívica con proyectos locales de todo el país.
+  inicio: Buscá tu provincia y filtrá los proyectos por tema. Si vas a usar el directorio en una investigación, revisá la licencia y la cita sugerida en la página de datos.
+  enlaces:
+    Directorio en JSON: https://civictech.ar/api/proyectos
+    Fuentes y licencia: https://civictech.ar/datos
+la-crypta-dev:
+  repo: lacrypta/lacrypta-dev
+  etiquetas: [Hackatones, Lightning, Nostr]
+  resumen: Hackatones y proyectos argentinos para desarrollar con Bitcoin, Lightning y Nostr.
+  inicio: Recorré los proyectos de las hackatones y abrí sus repositorios para ver cómo resolvieron cada desafío. El README de esta ficha corresponde al sitio de la comunidad.
+  enlaces:
+    Proyectos de la comunidad: https://www.lacrypta.dev/projects
+    La Crypta: https://lacrypta.ar/
+nostr-wot:
+  repo: nostr-wot/nostr-wot-extension
+  tambien:
+    Nostr WoT SDK: nostr-wot/nostr-wot-sdk
+  etiquetas: [Extensión, Identidad, TypeScript]
+  resumen: Extensión para gestionar tu identidad en Nostr y decidir qué permisos dar a cada sitio.
+  inicio: Si querés desarrollar una aplicación, probá el ejemplo de TypeScript. Trae un grafo de prueba para medir la distancia entre perfiles sin conectarte a la red.
+  enlaces:
+    Tutorial del SDK en español: https://nostrwot.com/es/docs/sdk
+    Código del SDK: https://github.com/nostr-wot/nostr-wot-sdk
+mapping-bitcoin:
+  repo: DestBro/mappingbitcoin
+  etiquetas: [Mapas, Comercios, OpenStreetMap]
+  resumen: Mapa de comercios que aceptan bitcoin en Argentina, basado en OpenStreetMap.
+  inicio: Buscá una localidad o acercate a tu barrio en el mapa. Revisá la ficha del comercio y confirmá qué medios de pago acepta antes de ir.
+  enlaces:
+    Mapa interactivo: https://mappingbitcoin.com/es/map
+we-are-bitcoin:
+  etiquetas: [Educación, Economía, Inflación]
+  resumen: Guías sobre dinero, inflación y poder adquisitivo con ejemplos cotidianos.
+  inicio: Entrá a la sección de economía y elegí un artículo sobre precios o poder adquisitivo. Al final de cada lectura podés seguir las fuentes y explorar temas relacionados.
+  enlaces:
+    Todas las guías en español: https://wearebitcoin.org/es/learn
+ong-bitcoin-argentina:
+  etiquetas: [Cursos, Educación, Eventos]
+  resumen: Cursos, talleres y encuentros de Bitcoin para distintos niveles de experiencia.
+  inicio: Si es tu primer acercamiento, buscá las charlas gratuitas «Bitcoin de 0 a 100». La agenda también reúne encuentros presenciales y propuestas para docentes.
+  enlaces:
+    Bitcoin de 0 a 100: https://bitcoin.ar/0a100/
+    Agenda de encuentros: https://bitcoin.ar/#eventos
+argentina-dev:
+  etiquetas: [Programación, Eventos, Mentorías]
+  resumen: Comunidades de desarrollo por provincia, con eventos, mentorías y grupos locales.
+  inicio: Elegí tu provincia en el mapa y entrá al canal de la comunidad. También podés consultar la agenda conjunta o proponer un grupo de tu ciudad.
+  enlaces:
+    Ver comunidades: https://argentinadev.com/#comunidades
+    Próximos eventos: https://argentinadev.com/#eventos
+saltadev:
+  etiquetas: [Salta, NOA, Eventos]
+  resumen: Encuentros, cursos y proyectos para quienes programan, diseñan y emprenden en Salta.
+  inicio: Consultá los próximos eventos y fijate si hay que inscribirse. En la sección de recursos encontrás proyectos para conocer el trabajo de la comunidad del NOA.
+  enlaces:
+    Agenda de Salta: https://salta.dev/eventos/
+    Recursos de la comunidad: https://salta.dev/recursos/
+python-argentina:
+  repo: PyAr/pyarweb
+  etiquetas: [PyAr, Python, Django]
+  resumen: Comunidad de Python con foro, wiki, proyectos colaborativos y bolsa de trabajo.
+  inicio: La wiki de PyAr reúne material para aprender y proyectos que aceptan colaboración. Si te interesa Django, el repositorio de esta ficha contiene el sitio de la comunidad.
+  enlaces:
+    Wiki de PyAr: https://wiki.python.org.ar/
+chicas-en-tecnologia:
+  etiquetas: [Educación, Programación, Género]
+  resumen: Programas para que chicas y jóvenes aprendan a crear tecnología en equipo.
+  inicio: Compará los requisitos de edad, la modalidad y las fechas de cada experiencia. Podés registrarte para recibir novedades sobre las próximas convocatorias.
+  enlaces:
+    Conocer la comunidad: https://chicasentecnologia.org/es_ar/comunidad/
+sysarmy:
+  repo: sysarmy/sysarmy.github.io
+  etiquetas: [Sistemas, Sueldos, Trabajo]
+  resumen: Comunidad de sistemas, encuentros locales y encuesta de sueldos de tecnología.
+  inicio: Explorá los resultados de la encuesta por perfil y experiencia. Para conocer gente de tu ciudad, buscá un grupo local. El repositorio corresponde al sitio de sysarmy.
+  enlaces:
+    Encuesta de sueldos: https://openqube.io/sueldos
+    Grupos locales: https://sysarmy.com/chapters/
+nerdearla-argentina:
+  etiquetas: [Conferencia, Charlas, Buenos Aires]
+  resumen: Conferencia gratuita de tecnología y ciencia en Buenos Aires y por streaming.
+  inicio: Para ver una charla de una edición anterior, entrá a NERDflix y elegí un tema. En el sitio del evento podés consultar las fechas de la próxima edición argentina.
+  enlaces:
+    Charlas grabadas: https://nerdearla.com/nerdflix/browse/
